@@ -1,0 +1,465 @@
+{
+  "menu": [
+    {
+      "title": "Program",
+      "url": "/6953534fc1e85b0012dc4adc",
+      "icon": "block-portfolio.svg",
+      "isActive": true
+    },
+    {
+      "title": "Designation",
+      "url": "/6953534fc1e85b0012dc4add",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Semester",
+      "url": "/6953534fc1e85b0012dc4ade",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Program Stage",
+      "url": "/6953534fc1e85b0012dc4adf",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Course",
+      "url": "/6953534fc1e85b0012dc4ae0",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Facility",
+      "url": "/6953534fc1e85b0012dc4ae1",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Rotation",
+      "url": "/6953534fc1e85b0012dc4ae2",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Student",
+      "url": "/6953534fc1e85b0012dc4ae3",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Countries",
+      "url": "/6953534fc1e85b0012dc4ae4",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Checklist",
+      "url": "/6953534fc1e85b0012dc4ae5",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Document",
+      "url": "/6953534fc1e85b0012dc4ae6",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Admission Offer Acceptance",
+      "url": "/6953534fc1e85b0012dc4ae7",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Interviewer",
+      "url": "/6953534fc1e85b0012dc4ae8",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Leads",
+      "url": "/6953534fc1e85b0012dc4ae9",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Nationality",
+      "url": "/6953534fc1e85b0012dc4aea",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Course Addition/Exemption",
+      "url": "/6953534fc1e85b0012dc4aeb",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Financial Status",
+      "url": "/6953534fc1e85b0012dc4aec",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Department",
+      "url": "/6953534fc1e85b0012dc4aed",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Citizenship",
+      "url": "/6953534fc1e85b0012dc4aee",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Memo and Instructions",
+      "url": "/6953534fc1e85b0012dc4aef",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Preceptors",
+      "url": "/6953534fc1e85b0012dc4af0",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Internship Document",
+      "url": "/6953534fc1e85b0012dc4af1",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Track",
+      "url": "/6953534fc1e85b0012dc4af2",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Consultants",
+      "url": "/6953534fc1e85b0012dc4af3",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Rotations",
+      "url": "/6953534fc1e85b0012dc4af4",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Assessment Exam",
+      "url": "/6953534fc1e85b0012dc4af5",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Note",
+      "url": "/6953534fc1e85b0012dc4af6",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Medical Licensing Examination",
+      "url": "/6953534fc1e85b0012dc4af7",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Clinical Packet Document",
+      "url": "/6953534fc1e85b0012dc4af8",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Diploma Requirements",
+      "url": "/6953534fc1e85b0012dc4af9",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "HIPAA Certificates",
+      "url": "/6953534fc1e85b0012dc4afa",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "I-94",
+      "url": "/6953534fc1e85b0012dc4afb",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Vaccination & Prophylaxis",
+      "url": "/6953534fc1e85b0012dc4afc",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "View Patient Log",
+      "url": "/6953534fc1e85b0012dc4afd",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "AMSA",
+      "url": "/6953534fc1e85b0012dc4afe",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "CMDA",
+      "url": "/6953534fc1e85b0012dc4aff",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Professor",
+      "url": "/6953534fc1e85b0012dc4b00",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Professor Course",
+      "url": "/6953534fc1e85b0012dc4b01",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Class Schedule",
+      "url": "/6953534fc1e85b0012dc4b02",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Attendance & Promotions Sheet",
+      "url": "/6953534fc1e85b0012dc4b03",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Student Rotation",
+      "url": "/6953534fc1e85b0012dc4b04",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Faculty Recruitment",
+      "url": "/6953534fc1e85b0012dc4b05",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Faculty Evaluation",
+      "url": "/6953534fc1e85b0012dc4b06",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Faculty Enhancement Activity",
+      "url": "/6953534fc1e85b0012dc4b07",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Appeal Request Form",
+      "url": "/6953534fc1e85b0012dc4b08",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Change of Grade Form",
+      "url": "/6953534fc1e85b0012dc4b09",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Incident Report",
+      "url": "/6953534fc1e85b0012dc4b0a",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Mentorship Program",
+      "url": "/6953534fc1e85b0012dc4b0b",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Misconduct Report",
+      "url": "/6953534fc1e85b0012dc4b0c",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Exam Schedule",
+      "url": "/6953534fc1e85b0012dc4b0d",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Interviwer Form",
+      "url": "/6953534fc1e85b0012dc4b0e",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Committee Member Form",
+      "url": "/6953534fc1e85b0012dc4b0f",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Enrollment",
+      "url": "/6953534fc1e85b0012dc4b10",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Leave of Absence",
+      "url": "/6953534fc1e85b0012dc4b11",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Academics",
+      "url": "/6953534fc1e85b0012dc4b12",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Role",
+      "url": "/6953534fc1e85b0012dc4b13",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "User",
+      "url": "/6953534fc1e85b0012dc4b14",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Document Type",
+      "url": "/6953534fc1e85b0012dc4b15",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Assessment Exam Type",
+      "url": "/6953534fc1e85b0012dc4b16",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Users",
+      "url": "/6953534fc1e85b0012dc4b17",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Passport Details",
+      "url": "/6953534fc1e85b0012dc4b18",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Student Performance / Evaluation Form",
+      "url": "/6953534fc1e85b0012dc4b19",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Student Course Registration",
+      "url": "/6953534fc1e85b0012dc4b1a",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Student Satisfaction Survey",
+      "url": "/6953534fc1e85b0012dc4b1b",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Student Registration",
+      "url": "/6953534fc1e85b0012dc4b1c",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Course Grade",
+      "url": "/6953534fc1e85b0012dc4b1d",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Student Grade",
+      "url": "/6953534fc1e85b0012dc4b1e",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Students Dormitory Agreement",
+      "url": "/6953534fc1e85b0012dc4b1f",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Committee",
+      "url": "/6953534fc1e85b0012dc4b20",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Meeting Minutes Folder",
+      "url": "/6953534fc1e85b0012dc4b21",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "SPEC Committee Form",
+      "url": "/6953534fc1e85b0012dc4b22",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Scholarship",
+      "url": "/6953534fc1e85b0012dc4b23",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Course Register",
+      "url": "/6953534fc1e85b0012dc4b24",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Type",
+      "url": "/6953534fc1e85b0012dc4b25",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Subtype",
+      "url": "/6953534fc1e85b0012dc4b26",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Documents",
+      "url": "/6953534fc1e85b0012dc4b27",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Faculty Re-appointment",
+      "url": "/6953534fc1e85b0012dc4b28",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Faculty Promotion",
+      "url": "/6953534fc1e85b0012dc4b29",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Procedure",
+      "url": "/6953534fc1e85b0012dc4b2a",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "System",
+      "url": "/6953534fc1e85b0012dc4b2b",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Symptoms",
+      "url": "/6953534fc1e85b0012dc4b2c",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Diagnosis",
+      "url": "/6953534fc1e85b0012dc4b2d",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Procedure Log",
+      "url": "/6953534fc1e85b0012dc4b2e",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Course Evaluation",
+      "url": "/6953534fc1e85b0012dc4b2f",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Student Evaluation",
+      "url": "/6953534fc1e85b0012dc4b30",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Message Board",
+      "url": "/6953534fc1e85b0012dc4b31",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Clerkship",
+      "url": "/6953534fc1e85b0012dc4b32",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Faculty",
+      "url": "/6953534fc1e85b0012dc4b33",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Academics Document",
+      "url": "/6953534fc1e85b0012dc4b34",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Announcement",
+      "url": "/6953534fc1e85b0012dc4b35",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Weekly Lesson & Activity Plan",
+      "url": "/6953534fc1e85b0012dc4b36",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Test-Course Register",
+      "url": "/695facec399b060012d7a02d",
+      "icon": "block-portfolio.svg"
+    }
+  ]
+}
